@@ -1,0 +1,1 @@
+This project will become an Environmental Controller for an indoor grow box.  Please read the readme file for more information.  Also let me know if you have any recommendations or ideas on how to improve upon this idea.
